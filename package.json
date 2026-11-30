@@ -34,15 +34,15 @@
   "devDependencies": {
     "@playwright/test": "^1.62.1",
     "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.2.18",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.5",
-    "oxlint": "^1.93.0",
-    "postcss": "^8.5.26",
+    "oxlint": "^1.95.0",
+    "postcss": "^8.5.34",
     "prettier": "^3.9.6",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "zod": "^4.6.6"
